@@ -1,0 +1,134 @@
+/* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body styles */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f3f3f3;
+      /* Add top padding equal to header height to prevent content overlay */
+      padding-top: 70px;
+    }
+
+    /* Fixed header styles */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #000;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+      height: 70px; /* fixed height for consistent layout */
+    }
+
+    /* Logo styling */
+    .navleft img {
+      height: 50px;
+    }
+
+    /* Right container styling */
+    .navright {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Menu links */
+    .menu {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Links styling */
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .menu a:hover {
+      background-color: #444;
+    }
+
+    /* Button styling */
+    .btn a {
+      text-decoration: none;
+    }
+    .btn button {
+      border: 2px solid white;
+      padding: 6px 12px;
+      background: transparent;
+      color: white;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .btn button:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* Hamburger menu for small screens */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .menu-toggle span {
+      width: 25px;
+      height: 3px;
+      background-color: white;
+      margin: 4px 0;
+      transition: 0.4s;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      /* Navbar layout adjustment */
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+      }
+
+      /* Show hamburger menu */
+      .menu-toggle {
+        display: flex;
+        align-self: flex-end;
+      }
+
+      /* Hide menu by default, show when active */
+      .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #000;
+        padding: 10px 0;
+      }
+      .menu.active {
+        display: flex;
+      }
+
+      /* Full width buttons on small screens */
+      .btn {
+        width: 100%;
+        margin-top: 10px;
+      }
+      .btn button {
+        width: 100%;
+        padding: 10px;
+      }
+    }

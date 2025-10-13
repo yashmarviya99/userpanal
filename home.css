@@ -1,0 +1,196 @@
+/* Reset & Base Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f3f3f3;
+    line-height: 1.6;
+  }
+
+  /* Container for header image */
+  .banner-img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Stats Section */
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px 20px;
+    gap: 20px;
+  }
+  .stat-card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    background-color: #4A638D;
+    color: #fff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  .stat-card h1 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+  .stat-card h2 {
+    font-size: 2em;
+    margin-top: 10px;
+  }
+
+  /* View More Button */
+  .view-more-btn {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+  }
+  .view-more-btn button {
+    background-color: #1A3984;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  .view-more-btn button:hover {
+    background-color: #333;
+  }
+
+  /* Steps Section */
+  .steps-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 20px;
+  }
+  .step-card {
+    background: #fff;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+  .step-card:hover {
+    transform: translateY(-5px);
+  }
+  .step-header {
+    background-color: #4A638D;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    width: 100%;
+    text-align: center;
+  }
+  .step-body {
+    text-align: center;
+    padding: 15px 0;
+  }
+  .step-body img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+  }
+  .step-footer {
+    font-size: 0.9em;
+    color: #007bff;
+  }
+h1 {
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+    }
+
+    a {
+      display: block;
+      text-align: center;
+      margin: 10px 0;
+      text-decoration: none;
+      color: #003366;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    
+
+    .search-section {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .search-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    select {
+      padding: 8px;
+      font-size: 16px;
+      width: 200px;
+    }
+
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      background-color: #003366;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0055aa;
+    }
+  .map {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+
+  /* Responsive Styles */
+  @media(max-width: 768px) {
+    /* Adjust stats & steps layout for small screens */
+    .stats, .steps-container {
+      flex-direction: column;
+      align-items: center;
+    }
+    /* Map iframe width */
+    .map iframe {
+      width: 100%;
+      height: 250px;
+    }
+    /* Buttons & selects full width on small screens */
+    select, button {
+      min-width: 100%;
+    }
+    /* Center align search controls */
+    .search-controls {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
